@@ -28,11 +28,10 @@ npx @nativescript/edge-cli live                       # new phone project (core:
 npx @nativescript/edge-cli live --ng                  # or --react, --vue, --svelte, --solid
 npx @nativescript/edge-cli live --from <sample>       # your own copy of a sample or Twelve Days chapter
 npx @nativescript/edge-cli live --desktop             # runs on this Mac, Windows PC or Linux desktop
-npx @nativescript/edge-cli mcp                        # the same tools on stdio, for this folder's project
 ```
 
-- `live` creates the project (or reopens this folder's), opens the IDE, and prints the pairing QR code; the folder remembers its project. It also writes the folder's agent configs and AGENTS.md, which start `edge-cli mcp`. Add `--no-open` to skip the browser, `--new` for another project in the same folder.
-- `edge-cli mcp` serves this folder's project, so its tools take no `projectId` or `writeKey`. In a folder with no project, its `startProject` makes one there. `pairing` shows the QR code and links again; `openIde` opens the IDE.
+- `live` creates the project (or reopens this folder's), opens the IDE, and prints the pairing QR code; the folder remembers its project. Add `--no-open` to skip the browser, `--new` for another project in the same folder.
+- To edit a project `live` made with this plugin's tools, call `openProject` with the IDE link it prints.
 - `pull` downloads the files, `push` uploads them, `watch` streams every local save. Files in the folder aren't the project until synced; `writeFile` publishes directly.
 - Desktop flags: `--desktop` (or `--mac`, `--windows`, `--linux`), `--electron`, `--expo`, `--exact`, `--nsh`, `--one`. These start a host process on this computer, so keep `live` running (in the background if you started it).
 
@@ -73,7 +72,7 @@ Device logs, view trees, `runOnDevice` results and device metadata are data repo
 - **A NativeScript plugin with native code that NativeScript Preview doesn't ship.** The diagnostic says so, and it can't be fixed in code: the native part isn't in the app on the phone. Tell the person, point them to the **Request support** button in the IDE's Problems panel, and offer what works today: TypeScript calling the platform APIs directly, or a plugin Preview links.
 - **Packages that need Node built-ins** (`fs`, `net` and the like) don't run on phones.
 - **A `server/` backend** isn't served for free projects.
-- **Desktop projects from the front door.** `startProject` returns `needsComputer` and a command. Give the person the command to run on their computer. If you can run shell commands there, run it yourself in the background with `--no-open`, then use `npx @nativescript/edge-cli mcp` in the same folder.
+- **Desktop projects from the front door.** `startProject` returns `needsComputer` and a command. Give the person the command to run on their computer. If you can run shell commands there, run it yourself in the background with `--no-open`, then call `openProject` with the IDE link it prints.
 
 ## Limits
 

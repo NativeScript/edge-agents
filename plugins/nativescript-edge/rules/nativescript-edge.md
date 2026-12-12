@@ -4,7 +4,7 @@ trigger: always_on
 
 # NativeScript Edge
 
-When you work on a NativeScript Edge project (through the `nativescript-edge` MCP tools, the `ns-edge` tools `npx @nativescript/edge-cli mcp` serves, or a folder `edge-cli live` set up):
+When you work on a NativeScript Edge project (through the `nativescript-edge` MCP tools, or a folder `edge-cli live` set up):
 
 - Call `projectGuide` before your first edit. These projects follow rules a standard NativeScript app doesn't: `app/main.ts` returns the root View, never call `Application.run` or a framework's start function, and root files and `App_Resources/` never reach devices.
 - Edit with `writeFile`. If diagnostics come back, fix them first: devices keep the last good version until the project has none.
