@@ -1,7 +1,7 @@
 ---
 name: ns-binding-expressions
 description: Use when an XML {{ }} binding throws "Invalid expression syntax", "Disallowed binary operator", or "Invalid converter syntax", when arrow functions in bindings fail, when a binding writes garbage back to the model, or when wiring $value/$parent/$parents/converters — the expression allow-list, the two-way-by-default write-back and its string-substitution hazard, and the silent-global fallback for typo'd names.
-license: Apache-2.0
+license: MIT
 metadata:
   author: NativeScript
   source: https://github.com/NativeScript/skills

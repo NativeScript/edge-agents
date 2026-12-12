@@ -1,7 +1,7 @@
 ---
 name: ns-observable-set-semantics
 description: Use when Observable.set() doesn't fire propertyChange, when vm.someProp reads null while vm.get('someProp') works (fromObject accessor gap), when a View's propertyChange listener never fires (views raise textChange/checkedChange-style events instead), or when a listener won't detach or once('tap') keeps firing — set() compares by reference (WrappedValue.wrap is the escape hatch), fromObject only creates accessors for creation-time keys, and comma-joined event names subscribe to nothing.
-license: Apache-2.0
+license: MIT
 metadata:
   author: NativeScript
   source: https://github.com/NativeScript/skills

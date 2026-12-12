@@ -1,7 +1,7 @@
 ---
 name: ns-observable-array-change-events
 description: Use when handling ObservableArray change events (on('change', ...), ChangedData, args.action/index/addedCount/removed) or when a list misses updates after array.length = n — length assignments emit 'splice' (never add/delete), push reports the pre-push index, setItem's removed holds the old value, and the ObservableArray constructor has a numeric-arity trap.
-license: Apache-2.0
+license: MIT
 metadata:
   author: NativeScript
   source: https://github.com/NativeScript/skills

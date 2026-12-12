@@ -1,7 +1,7 @@
 ---
 name: ns-touch-animations
 description: Use when adding any tappable UI (buttons, pills, chips, cards), reviewing touch/press animation code, or tuning tap feel — enable TouchManager.enableGlobalTapAnimations once instead of wiring per-view touch handlers or manual scale animations, opt views out with ignoreTouchAnimation (singular — the plural is silently ignored), and override per-view with the touchAnimation property.
-license: Apache-2.0
+license: MIT
 metadata:
   author: NativeScript
   source: https://github.com/NativeScript/skills

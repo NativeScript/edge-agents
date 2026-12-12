@@ -1,7 +1,7 @@
 ---
 name: nativescript-edge
 description: Use when someone wants to build, try or change a NativeScript app that runs live on their phone (NativeScript Preview) or computer, play The Twelve Days of NativeScript, start from a NativeScript Edge sample, or work on a project from a preview.nativescript.org link or a folder with .ns-edge.json. Covers the two ways in (the nativescript-edge MCP server, or edge-cli in a terminal), pairing a phone, the edit-and-confirm loop, and what NativeScript Edge projects can't do.
-license: Apache-2.0
+license: MIT
 metadata:
   author: NativeScript
 ---

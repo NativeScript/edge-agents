@@ -1,7 +1,7 @@
 ---
 name: ns-listview-recycling
 description: Use when a ListView janks or stutters while scrolling, an itemTemplates template never applies, analytics or side effects in itemLoading fire far too often, or when writing itemLoading handlers / itemTemplateSelector / refresh() — the args.view recycling contract (only create when absent), the selector's silent fallback to the default template on unknown keys, and why refresh() re-fires itemLoading for every item.
-license: Apache-2.0
+license: MIT
 metadata:
   author: NativeScript
   source: https://github.com/NativeScript/skills

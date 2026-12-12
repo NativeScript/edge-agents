@@ -86,6 +86,6 @@ npx skills add NativeScript/edge-agents
 
 `startProject` returns an IDE link (`https://preview.nativescript.org/p/<id>/#key=<writeKey>`). The write key in it edits the project, so keep it to yourself; open the link once in your browser so the project counts on your Twelve Days tree, and paste it into a later session to carry on. To share a project, share the link without `#key=…`: it opens read-only with Fork to Edit.
 
-## Licence
+## License
 
-Apache-2.0, except seven skills from nstudio under MIT: see [NOTICE.md](NOTICE.md).
+[MIT](LICENSE)

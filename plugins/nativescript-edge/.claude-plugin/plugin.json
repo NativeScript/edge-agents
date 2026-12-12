@@ -5,6 +5,6 @@
   "author": { "name": "NativeScript" },
   "homepage": "https://preview.nativescript.org",
   "repository": "https://github.com/NativeScript/edge-agents",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "keywords": ["nativescript", "mobile", "ios", "android", "macos", "mcp", "live-reload"]
 }
