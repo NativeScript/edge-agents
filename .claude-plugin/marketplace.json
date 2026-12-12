@@ -1,0 +1,14 @@
+{
+  "name": "nativescript",
+  "owner": {
+    "name": "NativeScript"
+  },
+  "description": "NativeScript Edge plugins for coding agents: build NativeScript apps that run live on phones and computers.",
+  "plugins": [
+    {
+      "name": "nativescript-edge",
+      "source": "./plugins/nativescript-edge",
+      "description": "Build and change NativeScript apps that run live on your phone or computer from Cloudflare's edge: start a sample or a Twelve Days of NativeScript chapter, edit it, and check each change in a screenshot of the real device."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "nativescript-edge": { "type": "http", "url": "https://preview.nativescript.org/p/mcp" }
+  }
+}

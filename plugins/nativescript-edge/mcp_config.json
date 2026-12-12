@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "nativescript-edge": { "serverUrl": "https://preview.nativescript.org/p/mcp" }
+  }
+}

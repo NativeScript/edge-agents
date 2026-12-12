@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nativescript-edge",
+  "version": "0.1.0",
+  "description": "Build and change NativeScript apps that run live on your phone or computer from Cloudflare's edge: start a sample or a Twelve Days of NativeScript chapter, edit it, and check each change in a screenshot of the real device.",
+  "author": {
+    "name": "NativeScript"
+  },
+  "homepage": "https://preview.nativescript.org",
+  "repository": "https://github.com/NativeScript/edge-agents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "nativescript",
+    "mobile",
+    "ios",
+    "android",
+    "macos",
+    "mcp",
+    "live-reload"
+  ],
+  "logo": "assets/logo.png"
+}

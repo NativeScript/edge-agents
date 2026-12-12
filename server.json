@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.nativescript/edge",
+  "title": "NativeScript Edge",
+  "description": "Build NativeScript apps that run live on your phone or computer, from Cloudflare's edge.",
+  "websiteUrl": "https://preview.nativescript.org/p/",
+  "repository": {
+    "url": "https://github.com/NativeScript/edge-agents",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://preview.nativescript.org/p/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://preview.nativescript.org/p/_ide/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ]
+}
