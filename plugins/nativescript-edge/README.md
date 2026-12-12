@@ -2,6 +2,14 @@
 
 Build and change NativeScript apps that run live on your phone or computer. Start a sample or a chapter of The Twelve Days of NativeScript, open it on your phone in the free NativeScript Preview app (App Store and Google Play), and ask Claude for changes. Claude checks each change in a screenshot of your phone.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install nativescript-edge --marketplace NativeScript/edge-agents
+```
+
 ## What it adds
 
 - **The `nativescript-edge` MCP server** at `https://preview.nativescript.org/p/mcp`, with no account or sign-in. Its tools:
