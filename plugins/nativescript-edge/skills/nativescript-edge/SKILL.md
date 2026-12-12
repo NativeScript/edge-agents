@@ -1,6 +1,6 @@
 ---
 name: nativescript-edge
-description: Use when someone wants to build, try or change a NativeScript app that runs live on their phone (NativeScript Preview) or computer, play The Twelve Days of NativeScript, start from a NativeScript Edge sample, or work on a project from a preview.nativescript.org link or a folder with .ns-edge.json. Covers the two ways in (the nativescript-edge MCP server, or edge-cli in a terminal), pairing a phone, the edit-and-confirm loop, and what NativeScript Edge projects can't do.
+description: Use when someone wants to build, try or change a NativeScript app that runs live on their phone (NativeScript Preview) or computer, play The Twelve Days of NativeScript, start from a NativeScript Edge sample, or work on a project from a preview.nativescript.org link or a folder edge-cli set up. Covers the two ways in (the nativescript-edge MCP server, or edge-cli in a terminal), pairing a phone, the edit-and-confirm loop, and what NativeScript Edge projects can't do.
 license: MIT
 metadata:
   author: NativeScript
@@ -31,8 +31,8 @@ npx @nativescript/edge-cli live --desktop             # runs on this Mac, Window
 npx @nativescript/edge-cli mcp                        # the same tools on stdio, for this folder's project
 ```
 
-- `live` creates the project (or reopens this folder's), opens the IDE, prints the pairing QR code, and saves the keys to `.ns-edge.json`. It also writes the folder's agent configs and AGENTS.md, which start `edge-cli mcp`. Add `--no-open` to skip the browser, `--new` for another project in the same folder.
-- `edge-cli mcp` reads the keys from `.ns-edge.json`, so project tools take no `projectId` or `writeKey`. In a folder with no project, its `startProject` makes one there. `pairing` shows the QR code and links again; `openIde` opens the IDE.
+- `live` creates the project (or reopens this folder's), opens the IDE, and prints the pairing QR code; the folder remembers its project. It also writes the folder's agent configs and AGENTS.md, which start `edge-cli mcp`. Add `--no-open` to skip the browser, `--new` for another project in the same folder.
+- `edge-cli mcp` serves this folder's project, so its tools take no `projectId` or `writeKey`. In a folder with no project, its `startProject` makes one there. `pairing` shows the QR code and links again; `openIde` opens the IDE.
 - `pull` downloads the files, `push` uploads them, `watch` streams every local save. Files in the folder aren't the project until synced; `writeFile` publishes directly.
 - Desktop flags: `--desktop` (or `--mac`, `--windows`, `--linux`), `--electron`, `--expo`, `--exact`, `--nsh`, `--one`. These start a host process on this computer, so keep `live` running (in the background if you started it).
 
@@ -91,4 +91,4 @@ A holiday game at `https://preview.nativescript.org/p/twelve-days`: one chapter 
 
 ## Keep private
 
-The write key edits the project and runs code on its devices. It is in the IDE link, the `writeKey` field and `.ns-edge.json`. Never put it in anything the person might share (a screenshot caption, an issue, a public file), never commit `.ns-edge.json`, and never print it unless the person asks for their IDE link. To share a project, give its link without the key (`https://preview.nativescript.org/p/<id>/`): it opens read-only with Fork to Edit.
+The write key edits the project and runs code on its devices. It is in the IDE link and the `writeKey` field. Never put it in anything the person might share (a screenshot caption, an issue, a public file), and never print it unless the person asks for their IDE link. To share a project, give its link without the key (`https://preview.nativescript.org/p/<id>/`): it opens read-only with Fork to Edit.

@@ -36,7 +36,7 @@ For a later change, bump `version` in `server.json` and publish again. Keep the 
 
 Both are submitted at https://claude.ai/directory/manage → **Submit new**, by an Owner of a paid organization.
 
-- **Plugin bundle:** repository `NativeScript/edge-agents`, plugin path `plugins/nativescript-edge`, branch `main`. Check first with `claude plugin validate --strict plugins/nativescript-edge` (it passes). It asks data-handling questions and a contact email.
+- **Plugin bundle:** repository `NativeScript/edge-agents`, plugin path `plugins/nativescript-edge`, branch `main`. Check first with `claude plugin validate --strict plugins/nativescript-edge` (it passes). It asks data-handling questions and a contact email. The privacy policy is OpenJS Foundation's (`https://privacy-policy.openjsf.org`), which nativescript.org links to.
 - **MCP connector** (for claude.ai, Claude Desktop and mobile without the plugin): URL `https://preview.nativescript.org/p/mcp`, "no sign-in required". It needs a privacy policy URL, an icon, a docs URL (this README), a support contact, and a test of every tool. It also requires every tool to carry a `title` and a `readOnlyHint` or `destructiveHint` annotation, which the server doesn't send yet.
 
 Without either listing, anyone can already use `claude plugin marketplace add NativeScript/edge-agents`, or add the URL as a custom connector.
@@ -45,13 +45,23 @@ Without either listing, anyone can already use `claude plugin marketplace add Na
 
 Without a listing, Codex users can run `codex plugin marketplace add NativeScript/edge-agents`, and ChatGPT users can add a custom connector.
 
-For a listing: https://platform.openai.com/plugins → **Upload new or existing plugin**, with a ZIP of `plugins/nativescript-edge` (`cd plugins/nativescript-edge && zip -r ../../nativescript-edge.zip . -x '.claude-plugin/*'`). It needs organization verification and:
+For a listing: https://platform.openai.com/plugins → **Upload new or existing plugin**, with this ZIP, which adds `openai/`'s manifest and MCP file to the plugin's skills:
+
+```sh
+rm -rf build && mkdir -p build/openai/assets
+cp -R plugins/nativescript-edge/skills build/openai/
+cp openai/plugin.json openai/mcp.json build/openai/
+cp plugins/nativescript-edge/.claude-plugin/icon.png build/openai/assets/logo.png
+(cd build/openai && zip -qr ../nativescript-edge-openai.zip .)
+```
+
+It needs organization verification and:
 
 - website, support, privacy policy and terms of service URLs;
 - domain verification: a token served as plain text at `https://preview.nativescript.org/.well-known/openai-apps-challenge`. That path belongs to the classic Preview Worker, not ns-edge, so it has to be added there;
 - for review: five test prompts that should use the plugin and three that shouldn't, a demo recording URL, and release notes.
 
-`mcp.json` already declares `auth.type: "none"`.
+`openai/mcp.json` already declares `auth.type: "none"`.
 
 ## 5. Gemini CLI
 

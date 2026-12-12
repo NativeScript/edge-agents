@@ -18,6 +18,7 @@ Everything here talks to one MCP server, `https://preview.nativescript.org/p/mcp
 | `.agents/plugins/marketplace.json` | The Codex marketplace |
 | `gemini-extension.json` | The Gemini CLI extension |
 | `server.json` | The MCP Registry entry |
+| `openai/` | The manifest and MCP file for the OpenAI Plugins Directory upload, kept out of the plugin folder because Claude's directory refuses an `mcp.json` (see PUBLISHING.md) |
 
 ## Install
 

@@ -24,12 +24,12 @@ Rich text inside a single text component:
 ```ts
 import { FormattedString, Span } from '@nativescript/core';
 
-const fs = new FormattedString();
+const formatted = new FormattedString();
 const bold = new Span();
 bold.text = '14 ';
 bold.fontWeight = 'bold';
-fs.spans.push(bold);
-label.formattedText = fs;
+formatted.spans.push(bold);
+label.formattedText = formatted;
 ```
 
 ## The traps
@@ -44,7 +44,7 @@ const link = new Span();
 link.text = 'View all';
 link.color = new Color('#2563eb');
 link.on(Span.linkTapEvent, () => openAllItems());
-fs.spans.push(link);
+formatted.spans.push(link);
 // iOS additionally needs user interaction enabled on the owning text view for links inside selectable text.
 ```
 

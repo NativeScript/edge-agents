@@ -7,5 +7,5 @@
       "httpUrl": "https://preview.nativescript.org/p/mcp"
     }
   },
-  "contextFileName": "plugins/nativescript-edge/rules/AGENTS.md"
+  "contextFileName": "plugins/nativescript-edge/rules/nativescript-edge.md"
 }
