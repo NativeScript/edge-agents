@@ -4,7 +4,7 @@ Build NativeScript apps that run live on your phone or computer, with the coding
 
 Everything here talks to one MCP server, `https://preview.nativescript.org/p/mcp` (streamable HTTP, no account or key):
 
-- **Tools:** `campaign`, `listSamples`, `startProject`, `openProject`, and every project tool (`projectGuide`, `listFiles`, `readFile`, `writeFile`, `deleteFile`, `projectInfo`, `readDeviceLogs`, `screenshot`, `viewTree`, `runOnDevice`, `restartApp`).
+- **Tools:** `campaign`, `listSamples`, `startProject`, `openProject`, and every project tool (`projectGuide`, `listFiles`, `readFile`, `writeFile`, `deleteFile`, `projectInfo`, `readDeviceLogs`, `screenshot`, `viewTree`, `restartApp`).
 - **Prompts:** `play-today`, `play-chapter`, `try-sample`.
 - In chat apps that support MCP Apps, `startProject` shows the pairing QR code in the conversation.
 

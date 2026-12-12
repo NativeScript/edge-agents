@@ -16,7 +16,7 @@ In Claude Code:
   - `campaign`, `listSamples`: what you can start.
   - `startProject`, `openProject`: start your own copy of a sample or template, or carry on with one from its IDE link.
   - `projectGuide`, `listFiles`, `readFile`, `writeFile`, `deleteFile`, `projectInfo`: read and change the project.
-  - `screenshot`, `viewTree`, `readDeviceLogs`, `runOnDevice`, `restartApp`: check the app on your paired phone or computer.
+  - `screenshot`, `viewTree`, `readDeviceLogs`, `restartApp`: check the app on your paired phone or computer.
 - **Prompts:** `play-today`, `play-chapter`, `try-sample`.
 - **Skills:** `nativescript-edge` (the workflow) and 23 `ns-*` skills on NativeScript runtime code: CSS, layout, bindings, animations, lists, native APIs.
 
