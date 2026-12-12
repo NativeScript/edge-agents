@@ -1,6 +1,6 @@
 # NativeScript Edge
 
-Build and change NativeScript apps that run live on your phone or computer. Start a sample or a chapter of The Twelve Days of NativeScript, open it on your phone in the free NativeScript Preview app (App Store and Google Play), and ask Claude for changes. Claude checks each change in a screenshot of your phone.
+Build and change NativeScript apps that run live on your phone or computer. Start your own project from a starter app or a chapter of The Twelve Days of NativeScript, open it on your phone in the free NativeScript Preview app (App Store and Google Play), and ask Claude for changes. Claude checks each change in a screenshot of your phone.
 
 ## Install
 
@@ -13,11 +13,11 @@ In Claude Code:
 ## What it adds
 
 - **The `nativescript-edge` MCP server** at `https://preview.nativescript.org/p/mcp`, with no account or sign-in. Its tools:
-  - `campaign`, `listSamples`: what you can start.
-  - `startProject`, `openProject`: start your own copy of a sample or template, or carry on with one from its IDE link.
+  - `campaign`, `listStarters`: what you can start from.
+  - `startProject`, `openProject`: start your own project from a starter app or template, or carry on with one of yours from its IDE link.
   - `projectGuide`, `listFiles`, `readFile`, `writeFile`, `deleteFile`, `projectInfo`: read and change the project.
   - `screenshot`, `viewTree`, `readDeviceLogs`, `restartApp`: check the app on your paired phone or computer.
-- **Prompts:** `play-today`, `play-chapter`, `try-sample`.
+- **Prompts:** `play-today`, `play-chapter`, `try-starter`.
 - **Skills:** `nativescript-edge` (the workflow) and 23 `ns-*` skills on NativeScript runtime code: CSS, layout, bindings, animations, lists, native APIs.
 
 ## Your project's keys

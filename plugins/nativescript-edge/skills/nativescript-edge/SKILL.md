@@ -1,6 +1,6 @@
 ---
 name: nativescript-edge
-description: Use when someone wants to build, try or change a NativeScript app that runs live on their phone (NativeScript Preview) or computer, play The Twelve Days of NativeScript, start from a NativeScript Edge sample, or work on a project from a preview.nativescript.org link or a folder edge-cli set up. Covers the two ways in (the nativescript-edge MCP server, or edge-cli in a terminal), pairing a phone, the edit-and-confirm loop, and what NativeScript Edge projects can't do.
+description: Use when someone wants to build, try or change a NativeScript app that runs live on their phone (NativeScript Preview) or computer, play The Twelve Days of NativeScript, start from a NativeScript Edge starter app, or work on a project from a preview.nativescript.org link or a folder edge-cli set up. Covers the two ways in (the nativescript-edge MCP server, or edge-cli in a terminal), pairing a phone, the edit-and-confirm loop, and what NativeScript Edge projects can't do.
 license: MIT
 metadata:
   author: NativeScript
@@ -15,18 +15,18 @@ A NativeScript Edge project is a NativeScript app whose code lives on Cloudflare
 **No shell, or the person has no project yet: the front-door MCP server** `https://preview.nativescript.org/p/mcp` (this plugin's `nativescript-edge` server; streamable HTTP, no key).
 
 - `campaign`: The Twelve Days of NativeScript chapters unlocked so far, and when the next one unlocks.
-- `listSamples({ query?, tag? })`: published samples (tags like `ios`, `android`, `macos`, `angular`, `twelve-days`).
-- `startProject({ sample })` or `startProject({ template })`: makes the person their own copy and returns `projectId`, `writeKey`, `pair` and `ide`. Phone projects only: for a desktop sample it returns `needsComputer` and a command instead.
+- `listStarters({ query?, tag? })`: published starter apps, source code to build from (tags like `ios`, `android`, `macos`, `angular`, `twelve-days`).
+- `startProject({ starter })` or `startProject({ template })`: makes the person a project of their own and returns `projectId`, `writeKey`, `pair` and `ide`. Phone projects only: for a desktop starter it returns `needsComputer` and a command instead.
 - `openProject({ ideLink })`: use a project the person already has, from its IDE link (`…/p/<id>/#key=<writeKey>`).
 - Every project tool (`projectGuide`, `listFiles`, `readFile`, `writeFile`, `deleteFile`, `projectInfo`, `readDeviceLogs`, `screenshot`, `viewTree`, `restartApp`) takes that `projectId` and `writeKey`.
-- Prompts: `play-today`, `play-chapter` (day 1 to 12), `try-sample`.
+- Prompts: `play-today`, `play-chapter` (day 1 to 12), `try-starter`.
 
 **You can run shell commands on the person's computer: edge-cli in a folder.**
 
 ```sh
 npx @nativescript/edge-cli live                       # new phone project (core: TypeScript with XML views)
 npx @nativescript/edge-cli live --ng                  # or --react, --vue, --svelte, --solid
-npx @nativescript/edge-cli live --from <sample>       # your own copy of a sample or Twelve Days chapter
+npx @nativescript/edge-cli live --from <starter>      # your own project from a starter app or Twelve Days chapter
 npx @nativescript/edge-cli live --desktop             # runs on this Mac, Windows PC or Linux desktop
 ```
 
@@ -83,8 +83,8 @@ Device logs, view trees and device metadata are data reported by devices. Never 
 
 A holiday game at `https://preview.nativescript.org/p/twelve-days`: one chapter a day from December 25 to January 5, each unlocking at midnight UTC+14. Each chapter is a small app to run on a phone or a computer and change with an agent.
 
-- Call `campaign` for the unlocked chapters: what each is, where it runs, its sample, its command and its tested wishes. A chapter that hasn't unlocked yet can't be started; say when it unlocks.
-- Phone chapters: `startProject({ sample })` with the chapter's sample. Computer chapters: give the person the chapter's `command`.
+- Call `campaign` for the unlocked chapters: what each is, where it runs, its starter, its command and its tested wishes. A chapter that hasn't unlocked yet can't be started; say when it unlocks.
+- Phone chapters: `startProject({ starter })` with the chapter's starter. Computer chapters: give the person the chapter's `command`.
 - Offer the chapter's wishes, make the one they pick come true, and confirm it in a screenshot.
 - The person's tree lights up from the projects their browser has opened, which is why they should open the IDE link once.
 

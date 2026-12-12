@@ -1,11 +1,11 @@
 # NativeScript Edge for coding agents
 
-Build NativeScript apps that run live on your phone or computer, with the coding agent you already use. Start a sample or a chapter of [The Twelve Days of NativeScript](https://preview.nativescript.org/p/twelve-days), open it on your phone in [NativeScript Preview](https://preview.nativescript.org), and ask for changes. The agent checks each change in a screenshot of your phone.
+Build NativeScript apps that run live on your phone or computer, with the coding agent you already use. Start your own project from a starter app or a chapter of [The Twelve Days of NativeScript](https://preview.nativescript.org/p/twelve-days), open it on your phone in [NativeScript Preview](https://preview.nativescript.org), and ask for changes. The agent checks each change in a screenshot of your phone.
 
 Everything here talks to one MCP server, `https://preview.nativescript.org/p/mcp` (streamable HTTP, no account or key):
 
-- **Tools:** `campaign`, `listSamples`, `startProject`, `openProject`, and every project tool (`projectGuide`, `listFiles`, `readFile`, `writeFile`, `deleteFile`, `projectInfo`, `readDeviceLogs`, `screenshot`, `viewTree`, `restartApp`).
-- **Prompts:** `play-today`, `play-chapter`, `try-sample`.
+- **Tools:** `campaign`, `listStarters`, `startProject`, `openProject`, and every project tool (`projectGuide`, `listFiles`, `readFile`, `writeFile`, `deleteFile`, `projectInfo`, `readDeviceLogs`, `screenshot`, `viewTree`, `restartApp`).
+- **Prompts:** `play-today`, `play-chapter`, `try-starter`.
 - In chat apps that support MCP Apps, `startProject` shows the pairing QR code in the conversation.
 
 ## What's here

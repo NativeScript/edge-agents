@@ -46,4 +46,4 @@ Cloud agents run in a sandbox whose network may not reach `preview.nativescript.
 
 ## Without a repository
 
-The same server works from any MCP client: `claude mcp add --transport http nativescript-edge https://preview.nativescript.org/p/mcp`, or a custom connector in claude.ai or ChatGPT with no sign-in. In a terminal, `npx @nativescript/edge-cli live --from <sample>` starts a chapter in the current folder and sets that folder up for Claude Code, Codex, Antigravity, Cursor and VS Code.
+The same server works from any MCP client: `claude mcp add --transport http nativescript-edge https://preview.nativescript.org/p/mcp`, or a custom connector in claude.ai or ChatGPT with no sign-in. In a terminal, `npx @nativescript/edge-cli live --from <starter>` starts a chapter in the current folder and sets that folder up for Claude Code, Codex, Antigravity, Cursor and VS Code.

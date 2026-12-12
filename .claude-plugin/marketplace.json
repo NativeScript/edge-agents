@@ -8,7 +8,7 @@
     {
       "name": "nativescript-edge",
       "source": "./plugins/nativescript-edge",
-      "description": "Build and change NativeScript apps that run live on your phone or computer from Cloudflare's edge: start a sample or a Twelve Days of NativeScript chapter, edit it, and check each change in a screenshot of the real device."
+      "description": "Build and change NativeScript apps that run live on your phone or computer from Cloudflare's edge: start your own project from a starter app or a Twelve Days of NativeScript chapter, edit it, and check each change in a screenshot of the real device."
     }
   ]
 }
