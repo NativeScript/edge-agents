@@ -24,7 +24,7 @@ The agent uses NativeScript Edge's MCP server, `https://preview.nativescript.org
 | Claude Code, in a terminal or on the web | `.mcp.json` |
 | Codex | `.codex/config.toml` (Codex loads it once the project is trusted) |
 | Antigravity | `.agents/mcp_config.json` |
-| Cursor | `.cursor/mcp.json` |
+| Grok Build | `.cursor/mcp.json` |
 | VS Code (GitHub Copilot) | `.vscode/mcp.json` |
 
 `AGENTS.md` (and `CLAUDE.md`, which points at it) tells the agent how to play. Your project's keys are never written to the repository: keep the IDE link the agent gives you, and paste it into a later session to carry on.
@@ -35,7 +35,7 @@ Cloud agents run in a sandbox whose network may not reach `preview.nativescript.
 
 - **Claude Code on the web:** in the environment's settings, add `preview.nativescript.org` to the allowed domains, or choose full network access.
 - **Codex cloud:** turn on internet access for the agent phase and allow `preview.nativescript.org`.
-- **Cursor cloud agents:** allow `preview.nativescript.org` in the network settings, and add the MCP server in the web app, since hosted agents don't read `.cursor/mcp.json`.
+- **Grok Build Cloud Agents:** allow `preview.nativescript.org` in the network settings, and add the MCP server in the Grok Build web app, since hosted agents don't read `.cursor/mcp.json`.
 - **GitHub Copilot coding agent:** add the server under the repository's Settings → Copilot → MCP servers:
 
   ```json
@@ -46,4 +46,4 @@ Cloud agents run in a sandbox whose network may not reach `preview.nativescript.
 
 ## Without a repository
 
-The same server works from any MCP client: `claude mcp add --transport http nativescript-edge https://preview.nativescript.org/p/mcp`, or a custom connector in claude.ai or ChatGPT with no sign-in. In a terminal, `npx @nativescript/edge-cli live --from <starter>` starts a chapter in the current folder and sets that folder up for Claude Code, Codex, Antigravity, Cursor and VS Code.
+The same server works from any MCP client: `claude mcp add --transport http nativescript-edge https://preview.nativescript.org/p/mcp`, or a custom connector in claude.ai or ChatGPT with no sign-in. In a terminal, `npx @nativescript/edge-cli live --from <starter>` starts a chapter in the current folder and sets that folder up for Claude Code, Codex, Antigravity, Grok Build and VS Code.

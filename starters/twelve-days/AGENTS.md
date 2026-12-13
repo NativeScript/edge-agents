@@ -1,6 +1,6 @@
 # The Twelve Days of NativeScript, with your agent
 
-This repository is a starting point for playing [The Twelve Days of NativeScript](https://preview.nativescript.org/p/twelve-days) with a coding agent: Claude Code, Codex, Antigravity, Cursor, VS Code or a cloud agent. There is no app code here. The person's app lives on NativeScript Edge, runs on their phone in NativeScript Preview, and hot-reloads as you edit it through the `nativescript-edge` MCP tools.
+This repository is a starting point for playing [The Twelve Days of NativeScript](https://preview.nativescript.org/p/twelve-days) with a coding agent: Claude Code, Codex, Antigravity, Grok Build, VS Code or a cloud agent. There is no app code here. The person's app lives on NativeScript Edge, runs on their phone in NativeScript Preview, and hot-reloads as you edit it through the `nativescript-edge` MCP tools.
 
 ## Starting
 

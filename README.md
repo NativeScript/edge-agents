@@ -59,7 +59,7 @@ The server alone: `agy mcp add --type http nativescript-edge https://preview.nat
 gemini extensions install https://github.com/NativeScript/edge-agents
 ```
 
-### Cursor
+### Grok Build (formerly Cursor)
 
 Open `cursor://anysphere.cursor-deeplink/mcp/install?name=nativescript-edge&config=eyJ1cmwiOiJodHRwczovL3ByZXZpZXcubmF0aXZlc2NyaXB0Lm9yZy9wL21jcCJ9`
 
@@ -81,7 +81,7 @@ npx skills add NativeScript/edge-agents
 
 ### In a project folder
 
-`npx @nativescript/edge-cli live` starts a project in the current folder and writes configs for Claude Code, Codex, Antigravity, Cursor, VS Code and Gemini CLI that start `npx @nativescript/edge-cli mcp`. That server reads the project's keys from `.ns-edge.json`, so its tools need no project id or key.
+`npx @nativescript/edge-cli live` starts a project in the current folder and writes configs for Claude Code, Codex, Antigravity, Grok Build, VS Code and Gemini CLI that start `npx @nativescript/edge-cli mcp`. That server reads the project's keys from `.ns-edge.json`, so its tools need no project id or key.
 
 ## Your project's keys
 
