@@ -80,6 +80,6 @@ Views with `touchAnimation` set animate even without `enableGlobalTapAnimations`
 * `grep -rn 'ignoreTouchAnimations' src` — plural typo, silently no-ops; fix to `ignoreTouchAnimation`.
 * Manual `view.animate({ scale })` inside tap/touch handlers → remove in favor of the global animation or a `touchAnimation` override.
 
-API docs: https://docs.nativescript.org/api/classes/TouchManager (append `.md` for a fetchable markdown version).
+API docs: https://docs.nativescript.org/api/classes/TouchManager.
 
 Verified 2026-08: iOS 26 simulator + Android 15 emulator, @nativescript/core 9.1.0-alpha.11, in a production app with global tap animations enabled app-wide.

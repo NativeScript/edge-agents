@@ -24,9 +24,16 @@ In Claude Code:
 
 `startProject` returns an IDE link that holds the project's write key. Keep it to yourself: open it once in your browser, and paste it into a later conversation to carry on. To share a project, share its link without `#key=…`; it opens read-only.
 
-## Privacy
+## What it sends, and what it runs
 
-https://privacy-policy.openjsf.org
+The plugin connects to one server, `https://preview.nativescript.org/p/mcp`, run by NativeScript on Cloudflare.
+
+- **Sent to it:** what Claude passes to the tools. That is the content of files it writes to your project, the project's id and write key, and your search words for starter apps.
+- **Returned from it:** your project's files, and screenshots, view trees and logs from the phone or computer you paired with the project. `projectGuide` returns a reference on how the project's code is written. The plugin's skill carries those rules itself, for phone and desktop projects.
+- **Kept there:** your project, so your devices can load it. Anyone with the project's link can read its files. Free projects are deleted after 30 days with no edit, no open IDE and no connected device.
+- **Run on your computer:** nothing. The plugin has no hooks, scripts or local servers, and it installs no packages. Desktop projects need a separate command-line tool; Claude shows you its command, and you decide whether to run it.
+
+Privacy policy: https://privacy-policy.openjsf.org
 
 ## License
 
